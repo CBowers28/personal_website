@@ -30,7 +30,7 @@ npm run build      # next build (production build must succeed)
 ```
 
 Tests live next to the code they cover as `*.test.ts` (e.g.
-`src/lib/contact-validation.test.ts`). Add tests for any new pure logic —
+`src/lib/projects.test.ts`). Add tests for any new pure logic —
 validation, data transforms, formatting, and data-integrity invariants are
 the easiest and highest-value things to cover.
 

@@ -66,7 +66,7 @@ export type Collection = {
 export const COLLECTIONS: Collection[] = [
     {
         slug: "the-feed-ops",
-        name: "The Feed · Operations",
+        name: "The Feed, Operations",
         kicker: "Fulfillment & Forecasting",
         blurb: "The reporting, forecasting, and fulfillment software behind The Feed's growth.",
         longIntro:
@@ -87,7 +87,7 @@ export const COLLECTIONS: Collection[] = [
     {
         slug: "hci-research",
         name: "HCI Research",
-        kicker: "Ruiz HCI Lab · UF",
+        kicker: "Ruiz HCI Lab, UF",
         blurb: "Studies on gaze, AR, and human–AI interaction, the software and the analysis behind them.",
         longIntro:
             "In the Ruiz HCI Lab at UF I build the software behind human-subjects research, eye-tracking, augmented reality, and how people trust and use AI. That runs from real-time gaze pipelines to full study apps with IRB-compliant data collection, and into the analysis afterward. I like research questions you can only really answer by building the thing a person then sits down and uses.",
@@ -155,7 +155,7 @@ export const PROJECTS: Project[] = [
         github: "https://github.com/CBowers28/Senior_Project",
         showGithub: true,
         period: "Oct 2024 – Present",
-        org: "Ruiz HCI Lab · University of Florida",
+        org: "Ruiz HCI Lab, University of Florida",
         fullDescription:
             "I wrote the eye-tracking software for a NASA-funded study on how fighter pilots get fatigued during high-stress flight simulations. It pairs a Pupil Labs Core headset with ArUco marker detection to work out exactly where a pilot is looking on a physical cockpit display, in real time, so we can tell when their attention starts to slip. Getting gaze to map cleanly onto real hardware was the part I found genuinely interesting.",
         highlights: [
@@ -176,7 +176,7 @@ export const PROJECTS: Project[] = [
         github: "https://github.com/CBowers28/CIS6930-Final-Project",
         showGithub: true,
         period: "Fall 2025",
-        org: "CIS6930 · University of Florida",
+        org: "CIS6930, University of Florida",
         fullDescription:
             "For my graduate LLMs course (CIS6930) I helped turn Mistral-7B-Instruct into a tutor that actually knows the class material. I led the data side, blending UltraChat 200k, Infinity-Instruct, and Symbolic IT into one clean corpus, then built the training pipeline with LoRA/QLoRA so the whole thing fit on a single L4 GPU on UF's HiPerGator. After a general instruction pass and a second pass on the lecture slides, it scored about 10% higher token-level F1 than the base model and reached low perplexity on the course content. I mostly took this on because I wanted to understand how these models actually learn, by pulling one apart and retraining it myself.",
         highlights: [
@@ -189,7 +189,7 @@ export const PROJECTS: Project[] = [
         tech: ["Python", "PyTorch", "Hugging Face Transformers", "PEFT", "LoRA/QLoRA", "TRL", "BitsAndBytes", "Mistral-7B", "HiPerGator"],
     },
 
-    // ─── THE FEED · OPERATIONS ───────────────────────────────────────
+    // ─── THE FEED, OPERATIONS ───────────────────────────────────────
     {
         slug: "feed-metrics-reporting",
         showGithub: false,
@@ -202,14 +202,14 @@ export const PROJECTS: Project[] = [
         period: "May 2026 – Present",
         org: "The Feed",
         fullDescription:
-            "I built The Feed's company-wide metrics reporting system, the thing that finally gave leadership one honest view of operations instead of a pile of separate spreadsheets. It pulls the KPIs that were scattered across fulfillment, inventory, and demand (throughput, fill rate, regional demand, inventory turnover) into a single source of truth in Python and SQL. Those numbers are what leadership actually used to decide the East Coast expansion was a go, and it's now the data the weekly leadership reviews run on.",
+            "I built The Feed's company-wide metrics reporting system, the thing that finally gave leadership one honest view of operations instead of a pile of separate spreadsheets. It pulls the KPIs that were scattered across fulfillment, inventory, and demand (throughput, fill rate, regional demand, inventory turnover) into a single source of truth in Ruby on Rails and SQL. Those numbers are what leadership actually used to decide the East Coast expansion was a go, and it's now the data the weekly leadership reviews run on.",
         highlights: [
-            "Standardized cross-functional KPIs (order throughput, fill rate, regional demand, inventory turnover) into a unified reporting layer built on Python and SQL",
+            "Standardized cross-functional KPIs (order throughput, fill rate, regional demand, inventory turnover) into a unified reporting layer built on Ruby on Rails and SQL",
             "Built leadership-facing dashboards that informed the go/no-go for East Coast warehouse expansion",
             "Partnered with operations, fulfillment, and engineering to align metric definitions across teams previously using ad-hoc spreadsheets",
             "Reporting layer is now the canonical operational data source used in weekly leadership reviews",
         ],
-        tech: ["Python", "SQL", "PostgreSQL", "Ruby on Rails", "Pandas"],
+        tech: ["Ruby on Rails", "SQL", "PostgreSQL", "Python", "Pandas"],
     },
     {
         slug: "feed-ai-forecasting",
@@ -230,7 +230,7 @@ export const PROJECTS: Project[] = [
             "Integrated forecasts into purchasing workflows so reorder decisions reflect projected demand rather than trailing averages",
             "Coordinated with data, ops, and engineering to define accuracy targets and monitoring on forecast drift",
         ],
-        tech: ["Python", "SQL", "Pandas", "Scikit-Learn", "PostgreSQL"],
+        tech: ["Python", "SQL", "LightGBM", "Pandas", "Scikit-Learn", "PostgreSQL"],
     },
     {
         slug: "fuel-planner",
@@ -331,7 +331,7 @@ export const PROJECTS: Project[] = [
         github: "",
         showGithub: false,
         period: "Dec 2025 – Present",
-        org: "Digital Markets Initiative · University of Florida",
+        org: "Digital Markets Initiative, University of Florida",
         fullDescription:
             "I built an LLM pipeline to measure political sentiment across large text corpora, part of the Digital Markets Initiative's work on the economic and political footprint of foundation models. It runs on UF's HiPerGator supercomputer, generates sentence embeddings, and uses cosine similarity to cluster and classify sentiment at a scale you couldn't do by hand. I was less interested in the noise around LLMs than in what they actually let you measure once you point them at real text.",
         highlights: [
@@ -355,7 +355,7 @@ export const PROJECTS: Project[] = [
         showGithub: false,
         pdf: "/papers/self-gaze-ar.pdf",
         period: "Oct 2024 – Present",
-        org: "Ruiz HCI Lab · University of Florida",
+        org: "Ruiz HCI Lab, University of Florida",
         fullDescription:
             "This is an IEEE paper I co-authored around a fairly specific question: when two people work together in augmented reality, does showing someone their own gaze, on top of their partner's, actually help? We built a collocated sorting task in Unity for pairs of HoloLens 2 users and compared showing just the partner's gaze against showing both. I built the task and ran it as a proper user study under IRB approval. The short answer is that self-gaze isn't always needed, but it made people more confident in some collocated settings.",
         highlights: [
@@ -377,7 +377,7 @@ export const PROJECTS: Project[] = [
         showGithub: false,
         pdf: "/papers/companion-agent.pdf",
         period: "Oct 2024 – Present",
-        org: "Ruiz HCI Lab · University of Florida",
+        org: "Ruiz HCI Lab, University of Florida",
         fullDescription:
             "A paper I co-authored on how much an AI companion agent should disclose about itself, and what that does to how people perceive, trust, and engage with it. I built the full-stack web app that ran the study and logged the interactions, on a data pipeline that met the university's research protocol; then we measured perception across a few disclosure levels with validated surveys and analyzed the results in R. It turns out how much an agent 'opens up' really does move trust and likability.",
         highlights: [
@@ -398,7 +398,7 @@ export const PROJECTS: Project[] = [
         github: "",
         showGithub: false,
         period: "Oct 2024 – Present",
-        org: "Ruiz HCI Lab · University of Florida",
+        org: "Ruiz HCI Lab, University of Florida",
         fullDescription:
             "Ongoing research on how university students actually perceive and use generative AI in their coursework, where they trust it, where they lean on it too much, and where the ethical lines start to feel real to them. I built and deployed the full-stack web app that runs the studies, with an IRB-compliant pipeline for collecting the data, and we're analyzing it across trust, usefulness, and concern. I care about this one partly because I'm one of those students too.",
         highlights: [
@@ -421,7 +421,7 @@ export const PROJECTS: Project[] = [
         desc: "Risk guardrails, stop-losses and alerts, for a student trading fund",
         github: "",
         period: "Jan 2024 – Oct 2024",
-        org: "AlgoGators Investment Fund · University of Florida",
+        org: "AlgoGators Investment Fund, University of Florida",
         fullDescription:
             "I led the risk framework for AlgoGators, UF's student-run algorithmic trading fund. I got into finance in the first place because the idea of decisions driven purely by compute struck me as interesting, and this was that idea in practice: stop-loss thresholds and drawdown limits in pandas and NumPy that let the fund react to a bad market in real time instead of after the fact. I also led five analysts and put code review and testing in place, so we shipped fewer broken changes into the live system.",
         highlights: [
@@ -486,7 +486,7 @@ export const PROJECTS: Project[] = [
         github: "https://github.com/CBowers28/CNT5106C-Final-Project",
         showGithub: true,
         period: "Fall 2025",
-        org: "CNT5106C · University of Florida",
+        org: "CNT5106C, University of Florida",
         fullDescription:
             "For my computer networks course I wrote a full BitTorrent-style file-sharing system from scratch in Python, nothing doing the hard part for me. It implements the whole protocol over raw TCP: handshakes, bitfields to track who has which pieces, choke/unchoke scheduling, and optimistic unchoking so no peer starves. I tested it across a simulated six-node network and checked every peer's copy against the original with MD5. I took this one on because I wanted to actually understand how BitTorrent works, not just use it.",
         highlights: [
@@ -504,22 +504,30 @@ export const PROJECTS: Project[] = [
         name: "Portfolio Website",
         tag: "Project",
         color: { hex: "#C9A84C", code: "16-0946 TCX", name: "Harvest Gold" },
-        desc: "This site, a Pantone-themed portfolio in Next.js and TypeScript",
+        desc: "This site, in Next.js and TypeScript",
         github: "https://github.com/CBowers28",
         showGithub: true,
         period: "Feb 2026",
         org: "Personal Project",
         fullDescription:
-            "This is the site you're on. I built it from scratch in Next.js and TypeScript around a Pantone swatch theme, the cycling hero chip, the colors-over-time timeline, the project collections, and a contact form that mixes a unique Pantone color out of whatever name you type. It's the one project here that's really just for the craft of it.",
+            "This is the site you're on. I built it in Next.js and TypeScript, and it's the one project here that's really just for the craft of it. It has been a wall of color chips and a wall of race bibs, and now it's mostly white space. The small drawings on the project pages are drawn in code.",
         highlights: [
-            "Designed a Pantone-inspired aesthetic with custom typography (Bebas Neue, Cormorant Garamond, Space Mono) and a cycling hero color chip that transitions through 12 vivid colors every 30 seconds",
-            "Built a horizontal transit map timeline using percentage-based positioning so tracks scale fluidly to any screen width",
-            "Implemented a hash-based color generation function that derives a unique HSL Pantone swatch and color name from any visitor's name in real time",
-            "Created dynamic project and experience detail pages using Next.js 15 App Router with typed data from a shared projects.ts library",
-            "Integrated a contact form with Nodemailer/Gmail SMTP that sends a styled HTML email including the visitor's generated Pantone color chip",
+            "Small drawings that each explain one thing about a project, made as SVG in code",
         ],
-        tech: ["Next.js 15", "TypeScript", "React", "Tailwind CSS", "Nodemailer", "Vercel"],
+        tech: ["Next.js 16", "TypeScript", "React", "SVG", "Vercel"],
     },
+];
+
+/** The projects with a page of their own, best first. Add or reorder slugs here. */
+export const FEATURED = [
+    "feed-warehouse-expansion",
+    "strava-recommender",
+    "feed-ai-forecasting",
+    "feed-metrics-reporting",
+    "nasa-eye-tracking",
+    "self-gaze-ar",
+    "llm-sentiment-analysis",
+    "morgan-stanley-automation",
 ];
 
 export type Experience = {
@@ -551,6 +559,7 @@ export const EXPERIENCE: Experience[] = [
             "Led deployment of an AI forecasting pipeline using Python and SQL to predict stock and demand levels, reducing inventory discrepancies",
             "Built a production LightGBM recommendation stack (category/brand recommender + product re-ranker) and the athlete-facing Fuel Planner that consumes it",
             "Worked across software, operations, and warehouse engineering, bridging Python/SQL/Rails systems with Brightpick and CMC automation",
+            "Report to the CIO/CTO and present to the CEO/CFO; retained past the original internship term",
         ],
         tech: ["Python", "Ruby on Rails", "SQL", "PostgreSQL", "LightGBM", "FastAPI", "CAD", "Brightpick", "CMC"],
         relatedProjects: ["feed-metrics-reporting", "feed-warehouse-expansion", "feed-ai-forecasting", "strava-recommender", "product-reranker", "fuel-planner", "late-order-detection"],
@@ -560,7 +569,7 @@ export const EXPERIENCE: Experience[] = [
         company: "Morgan Stanley",
         role: "Software Engineering Intern",
         period: "May 2024 – Aug 2024",
-        location: "Atlanta, GA",
+        location: "Sarasota, FL",
         color: { hex: "#D2362B", code: "18-1662 TCX", name: "Flame Scarlet" },
         summary:
             "I supported portfolio operations for high-net-worth clients, around $750M+ in assets, and built the automation that took the manual work out of reporting and client outreach.",
@@ -594,7 +603,7 @@ export const EXPERIENCE: Experience[] = [
     {
         slug: "ruiz-hci-lab",
         company: "Ruiz HCI Lab",
-        role: "Undergraduate Researcher & Software Developer",
+        role: "Graduate Researcher & Software Developer",
         period: "Oct 2024 – Present",
         location: "University of Florida",
         color: { hex: "#E07B39", code: "16-1359 TCX", name: "Orange Peel" },
@@ -612,7 +621,7 @@ export const EXPERIENCE: Experience[] = [
     {
         slug: "digital-markets-initiative",
         company: "Digital Markets Initiative",
-        role: "Undergraduate Researcher & Software Developer",
+        role: "Graduate Researcher & Software Developer",
         period: "Dec 2025 – Present",
         location: "University of Florida",
         color: { hex: "#1A6B7A", code: "18-4528 TCX", name: "Mosaic Blue" },

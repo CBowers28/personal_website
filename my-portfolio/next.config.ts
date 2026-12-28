@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { FEATURED } from "./src/lib/projects";
 
 // ─── Content Security Policy ────────────────────────────────────────
 // Locks down where scripts, styles, images, and connections can come from,
@@ -7,10 +8,9 @@ import type { NextConfig } from "next";
 //   • script-src 'unsafe-inline' — Next.js App Router injects inline
 //     hydration/streaming scripts. A nonce-based policy would need per-request
 //     middleware and disables static optimization; the XSS surface here is
-//     tiny (no user input is ever rendered back into a page — the contact
-//     form's only sink is an escaped email), so inline scripts are acceptable.
-//   • style-src 'unsafe-inline' — the UI relies heavily on inline style
-//     attributes and CSS-in-JS, which require this.
+//     tiny (the site takes no user input), so inline scripts are acceptable.
+//   • style-src 'unsafe-inline' — next/image and a few components set inline
+//     style attributes, which require this.
 //   • Vercel Analytics is served same-origin in production but falls back to
 //     va.vercel-scripts.com, so it's allowlisted for script + connect.
 const csp = [
@@ -48,6 +48,19 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  images: {
+    // The photo of me. Its address carries a date, so a replaced photo shows at once.
+    localPatterns: [{ pathname: "/me.*" }],
+  },
+  // Addresses from the old site.
+  async redirects() {
+    return [
+      { source: `/projects/:slug(${FEATURED.join("|")})`, destination: "/work/:slug", permanent: true },
+      { source: "/projects/:slug*", destination: "/#work", permanent: true },
+      { source: "/experience/:slug", destination: "/about#:slug", permanent: true },
+      { source: "/life", destination: "/about", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
